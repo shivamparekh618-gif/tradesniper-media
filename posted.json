@@ -6,5 +6,6 @@
  {"date": "2026-12-02", "slot": "open", "format": "report card", "title": "Dec 1 Report Card: grading every exit"},
  {"date": "2026-12-02", "slot": "close", "format": "speedrun timer", "title": "Speedrun: MU +63% in 13 min vs TSLA +88% in 2 days"},
  {"date": "2026-12-03", "slot": "open", "format": "departure board", "title": "Departure board: Dec 2 alerts landed, OKTA +226%"},
- {"date": "2026-12-07", "slot": "close", "format": "draft day (sports draft big board)", "title": "Draft Day: 3 of 8 watchlist names drafted, 0 exits so far"}
+ {"date": "2026-12-07", "slot": "close", "format": "draft day (sports draft big board)", "title": "Draft Day: 3 of 8 watchlist names drafted, 0 exits so far"},
+ {"date": "2026-12-10", "slot": "open", "format": "scratch-off tickets", "title": "Scratch tickets: Dec 9 exits, COIN +242% answers Monday's draft-day question"}
 ]
