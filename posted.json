@@ -10,5 +10,7 @@
  {"date": "2026-12-10", "slot": "open", "format": "scratch-off tickets", "title": "Scratch tickets: Dec 9 exits, COIN +242% answers Monday's draft-day question"},
  {"date": "2026-12-14", "slot": "open", "format": "higher or lower (card-flip game show)", "title": "Higher or Lower: Friday's alerts, MU +132%, TSLA +133% sold Monday"},
  {"date": "2026-12-18", "slot": "open", "format": "market weather report (TV weather desk)", "title": "Thursday's alert weather: 8 sunny, 1 storm, AVGO +327%"},
- {"date": "2026-12-17", "slot": "close", "format": "medal ceremony (podium, Mon-Thu week so far)", "title": "Mon-Thu medal ceremony: SPX 6985C +427% gold, 15 of 17 green"}
+ {"date": "2026-12-17", "slot": "close", "format": "medal ceremony (podium, Mon-Thu week so far)", "title": "Mon-Thu medal ceremony: SPX 6985C +427% gold, 15 of 17 green"},
+ {"date": "2026-12-18", "slot": "close", "format": "text-thread story (phone chat bubbles)", "title": "Sold 70% for a loss, runners went 7x: SPX 7285C $3.60 to $28, CRWD +106% (so far today)"},
+ {"date": "2026-12-18", "slot": "close2", "format": "movie trailer (letterbox, intertitles, ticket stubs)", "title": "He called the bottom Wednesday: SPX 6985C +427%, AMD +276%, ORCL +152%, MSTR +126%, JPM +85%"}
 ]
