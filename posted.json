@@ -12,5 +12,7 @@
  {"date": "2026-12-18", "slot": "open", "format": "market weather report (TV weather desk)", "title": "Thursday's alert weather: 8 sunny, 1 storm, AVGO +327%"},
  {"date": "2026-12-17", "slot": "close", "format": "medal ceremony (podium, Mon-Thu week so far)", "title": "Mon-Thu medal ceremony: SPX 6985C +427% gold, 15 of 17 green"},
  {"date": "2026-12-18", "slot": "close", "format": "text-thread story (phone chat bubbles)", "title": "Sold 70% for a loss, runners went 7x: SPX 7285C $3.60 to $28, CRWD +106% (so far today)"},
- {"date": "2026-12-18", "slot": "close2", "format": "movie trailer (letterbox, intertitles, ticket stubs)", "title": "He called the bottom Wednesday: SPX 6985C +427%, AMD +276%, ORCL +152%, MSTR +126%, JPM +85%"}
+ {"date": "2026-12-18", "slot": "close2", "format": "movie trailer (letterbox, intertitles, ticket stubs)", "title": "He called the bottom Wednesday: SPX 6985C +427%, AMD +276%, ORCL +152%, MSTR +126%, JPM +85%"},
+ {"date": "2026-12-18", "slot": "manual", "format": "chat thread story (texting bubbles + wall clock)", "title": "He called the bottom in writing: Wed 10:54 AM, SPX 6985C +427%"},
+ {"date": "2026-12-18", "slot": "manual", "format": "elevator ride (floor indicator = his SPX levels)", "title": "Going up: bottom call to 7,247 in 3 days, SPX calls 3 for 3"}
 ]
