@@ -1,110 +1,21 @@
 [
- {
-  "date": "2026-11-30",
-  "slot": "manual",
-  "format": "receipt",
-  "title": "Bought on Black Friday, sold on Cyber Monday"
- },
- {
-  "date": "2026-11-30",
-  "slot": "manual",
-  "format": "game show (guess the exit)",
-  "title": "Guess the Exit: PANW, GOOGL"
- },
- {
-  "date": "2026-12-01",
-  "slot": "manual",
-  "format": "versus battle",
-  "title": "Cyber Monday vs Giving Tuesday"
- },
- {
-  "date": "2026-12-01",
-  "slot": "manual",
-  "format": "calendar story",
-  "title": "Bought before Thanksgiving: NBIS +368%"
- },
- {
-  "date": "2026-12-02",
-  "slot": "open",
-  "format": "report card",
-  "title": "Dec 1 Report Card: grading every exit"
- },
- {
-  "date": "2026-12-02",
-  "slot": "close",
-  "format": "speedrun timer",
-  "title": "Speedrun: MU +63% in 13 min vs TSLA +88% in 2 days"
- },
- {
-  "date": "2026-12-03",
-  "slot": "open",
-  "format": "departure board",
-  "title": "Departure board: Dec 2 alerts landed, OKTA +226%"
- },
- {
-  "date": "2026-12-07",
-  "slot": "close",
-  "format": "draft day (sports draft big board)",
-  "title": "Draft Day: 3 of 8 watchlist names drafted, 0 exits so far"
- },
- {
-  "date": "2026-12-10",
-  "slot": "open",
-  "format": "scratch-off tickets",
-  "title": "Scratch tickets: Dec 9 exits, COIN +242% answers Monday's draft-day question"
- },
- {
-  "date": "2026-12-14",
-  "slot": "open",
-  "format": "higher or lower (card-flip game show)",
-  "title": "Higher or Lower: Friday's alerts, MU +132%, TSLA +133% sold Monday"
- },
- {
-  "date": "2026-12-18",
-  "slot": "open",
-  "format": "market weather report (TV weather desk)",
-  "title": "Thursday's alert weather: 8 sunny, 1 storm, AVGO +327%"
- },
- {
-  "date": "2026-12-17",
-  "slot": "close",
-  "format": "medal ceremony (podium, Mon-Thu week so far)",
-  "title": "Mon-Thu medal ceremony: SPX 6985C +427% gold, 15 of 17 green"
- },
- {
-  "date": "2026-12-18",
-  "slot": "close",
-  "format": "text-thread story (phone chat bubbles)",
-  "title": "Sold 70% for a loss, runners went 7x: SPX 7285C $3.60 to $28, CRWD +106% (so far today)"
- },
- {
-  "date": "2026-12-18",
-  "slot": "close2",
-  "format": "movie trailer (letterbox, intertitles, ticket stubs)",
-  "title": "He called the bottom Wednesday: SPX 6985C +427%, AMD +276%, ORCL +152%, MSTR +126%, JPM +85%"
- },
- {
-  "date": "2026-12-18",
-  "slot": "manual",
-  "format": "chat thread story (texting bubbles + wall clock)",
-  "title": "He called the bottom in writing: Wed 10:54 AM, SPX 6985C +427%"
- },
- {
-  "date": "2026-12-18",
-  "slot": "manual",
-  "format": "elevator ride (floor indicator = his SPX levels)",
-  "title": "Going up: bottom call to 7,247 in 3 days, SPX calls 3 for 3"
- },
- {
-  "date": "2026-12-18",
-  "slot": "fix",
-  "format": "text-thread story (phone chat bubbles), corrected re-cut of close",
-  "title": "Sold 70% for 6x, runners went 7.8x: SPX 7285C $3.60 to $22/$28, +561% blended (alert edited 2:09 PM CT)"
- },
- {
-  "date": "2026-12-18",
-  "slot": "fix",
-  "format": "elevator ride, corrected re-cut",
-  "title": "Going up: bottom call to 7,247, SPX 7285C +561% blended (alert edited to $22.00)"
- }
+ {"date": "2026-11-30", "slot": "manual", "format": "receipt", "title": "Bought on Black Friday, sold on Cyber Monday"},
+ {"date": "2026-11-30", "slot": "manual", "format": "game show (guess the exit)", "title": "Guess the Exit: PANW, GOOGL"},
+ {"date": "2026-12-01", "slot": "manual", "format": "versus battle", "title": "Cyber Monday vs Giving Tuesday"},
+ {"date": "2026-12-01", "slot": "manual", "format": "calendar story", "title": "Bought before Thanksgiving: NBIS +368%"},
+ {"date": "2026-12-02", "slot": "open", "format": "report card", "title": "Dec 1 Report Card: grading every exit"},
+ {"date": "2026-12-02", "slot": "close", "format": "speedrun timer", "title": "Speedrun: MU +63% in 13 min vs TSLA +88% in 2 days"},
+ {"date": "2026-12-03", "slot": "open", "format": "departure board", "title": "Departure board: Dec 2 alerts landed, OKTA +226%"},
+ {"date": "2026-12-07", "slot": "close", "format": "draft day (sports draft big board)", "title": "Draft Day: 3 of 8 watchlist names drafted, 0 exits so far"},
+ {"date": "2026-12-10", "slot": "open", "format": "scratch-off tickets", "title": "Scratch tickets: Dec 9 exits, COIN +242% answers Monday's draft-day question"},
+ {"date": "2026-12-14", "slot": "open", "format": "higher or lower (card-flip game show)", "title": "Higher or Lower: Friday's alerts, MU +132%, TSLA +133% sold Monday"},
+ {"date": "2026-12-18", "slot": "open", "format": "market weather report (TV weather desk)", "title": "Thursday's alert weather: 8 sunny, 1 storm, AVGO +327%"},
+ {"date": "2026-12-17", "slot": "close", "format": "medal ceremony (podium, Mon-Thu week so far)", "title": "Mon-Thu medal ceremony: SPX 6985C +427% gold, 15 of 17 green"},
+ {"date": "2026-12-18", "slot": "close", "format": "text-thread story (phone chat bubbles)", "title": "Sold 70% for a loss, runners went 7x: SPX 7285C $3.60 to $28, CRWD +106% (so far today)"},
+ {"date": "2026-12-18", "slot": "close2", "format": "movie trailer (letterbox, intertitles, ticket stubs)", "title": "He called the bottom Wednesday: SPX 6985C +427%, AMD +276%, ORCL +152%, MSTR +126%, JPM +85%"},
+ {"date": "2026-12-18", "slot": "manual", "format": "chat thread story (texting bubbles + wall clock)", "title": "He called the bottom in writing: Wed 10:54 AM, SPX 6985C +427%"},
+ {"date": "2026-12-18", "slot": "manual", "format": "elevator ride (floor indicator = his SPX levels)", "title": "Going up: bottom call to 7,247 in 3 days, SPX calls 3 for 3"},
+ {"date": "2026-12-18", "slot": "fix", "format": "text-thread story (phone chat bubbles), corrected re-cut of close", "title": "Sold 70% for 6x, runners went 7.8x: SPX 7285C $3.60 to $22/$28, +561% blended (alert edited 2:09 PM CT)"},
+ {"date": "2026-12-18", "slot": "fix", "format": "elevator ride, corrected re-cut", "title": "Going up: bottom call to 7,247, SPX 7285C +561% blended (alert edited to $22.00)"},
+ {"date": "2026-12-18", "slot": "manual", "format": "Santa's nice list (parchment checklist in snow, Santa vs Grinch)", "title": "He called the Santa rally before it started: bottom at 6,895, SPX 6985C +427%, 7160C +89%, 7285C +561% blended"}
 ]
