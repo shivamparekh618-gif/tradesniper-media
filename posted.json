@@ -118,5 +118,11 @@
   "slot": "open",
   "format": "week wrapped (colour-block story cards, year-in-review app style)",
   "title": "His week, wrapped: 19 trades closed, 17 green, #1 SPX 7285C +561%, reds MRNA -64% and SPX 7000C -76%"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "open",
+  "format": "quiz show (3 questions, A/B/C buttons, countdown ring)",
+  "title": "3 questions about his week: biggest win SPX 7285C +561%, 6985C sold at $11.60 +427%, 17 of 19 green"
  }
 ]
