@@ -124,5 +124,11 @@
   "slot": "open",
   "format": "quiz show (3 questions, A/B/C buttons, countdown ring)",
   "title": "3 questions about his week: biggest win SPX 7285C +561%, 6985C sold at $11.60 +427%, 17 of 19 green"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "manual",
+  "format": "pop quiz (lined exam paper, A/B/C bubbles, red-pen grading)",
+  "title": "Sunday pop quiz: SPX 6985C +427%, AVGO +327% vs AMD +276%, SPX 7285C +561%, 17 of 19 green"
  }
 ]
