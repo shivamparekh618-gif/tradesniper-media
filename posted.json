@@ -124,5 +124,11 @@
   "slot": "open",
   "format": "quiz show (3 questions, A/B/C buttons, countdown ring)",
   "title": "3 questions about his week: biggest win SPX 7285C +561%, 6985C sold at $11.60 +427%, 17 of 19 green"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "close",
+  "format": "bar race (4-lane race track, finish flag)",
+  "title": "Held over the weekend, 4 for 4 Monday: GOOGL 285C +236%, AAPL 327.5C +174%, TEM 72C +106%, APP 500C +28%"
  }
 ]
