@@ -130,5 +130,11 @@
   "slot": "close",
   "format": "bar race (4-lane race track, finish flag)",
   "title": "Held over the weekend, 4 for 4 Monday: GOOGL 285C +236%, AAPL 327.5C +174%, TEM 72C +106%, APP 500C +28%"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "manual",
+  "format": "horse race (galloping horses, starting gates, photo finish)",
+  "title": "Monday's 4 exits as a horse race: GOOGL +236%, AAPL +174%, TEM +106%, APP +28%"
  }
 ]
