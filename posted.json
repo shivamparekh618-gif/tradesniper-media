@@ -136,5 +136,11 @@
   "slot": "manual",
   "format": "horse race (galloping horses, starting gates, photo finish)",
   "title": "Monday's 4 exits as a horse race: GOOGL +236%, AAPL +174%, TEM +106%, APP +28%"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "open",
+  "format": "gift unboxing (wrapped boxes on a shelf, lids pop, gift cards rise, one lump of coal)",
+  "title": "5 gifts from Monday, 1 is coal: GOOGL 285C +236%, AAPL 327.5C +174%, TEM 72C +106%, APP 500C +28%, SPX 7415C -100% (expired)"
  }
 ]
