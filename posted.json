@@ -148,5 +148,17 @@
   "slot": "close",
   "format": "mission control (rocket launch pads, telemetry cards, mission status board with AWAITING SELL)",
   "title": "6 launches, 0 landings so far today: SHOP 177.5C $2.30, TSLA 395C $2.78, SPX 7340 $4.00, MU 845C $6.85, SPCX 145P $1.22, JPM 310C $0.90 (entries only, no sells posted yet)"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "manual",
+  "format": "surf the wave (ocean swell, buoys = his SPX levels, wipeouts for reds)",
+  "title": "He called the Christmas wave a day early: SPX 7400C +338%, 7430C +290%, QQQ 678C +391%, SHOP 180C +358%, ANT 145C runner +511%; wipeouts PANW/PLTR/META/SPCX -100%, SPX 7380 -71%"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "story",
+  "format": "story frame of his Dec 24 P&L poster",
+  "title": "Christmas Eve P&L: +161.6% avg on exits, 8 green 4 red"
  }
 ]
