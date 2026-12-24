@@ -160,5 +160,11 @@
   "slot": "story",
   "format": "story frame of his Dec 24 P&L poster",
   "title": "Christmas Eve P&L: +161.6% avg on exits, 8 green 4 red"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "close",
+  "format": "naughty-or-nice list (parchment scroll unrolls under snow and holiday lights, tick/X boxes per trade, P&L rows ringed)",
+  "title": "Christmas Eve list: 8 nice, 4 naughty. ANT 145C runner +511%, QQQ 678C +391%, SHOP 180C +358%, SPX 7400C +338%; reds PANW/SPCX/META/PLTR -100%"
  }
 ]
